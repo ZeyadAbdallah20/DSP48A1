@@ -1,0 +1,101 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f vlog 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dF:/digital_design/PROJECTS/PROJECT_1
+T_opt
+!s110 1754183802
+VcH4a;UkOcX:XNV8AdTj:i2
+04 10 4 work DSP48A1_TB fast 0
+=1-64d69ab4a898-688eb87a-1ce-5a6c
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+R1
+vDSP48A1
+!s110 1754191422
+!i10b 1
+!s100 0B`]A0d003m>_hAWYl>W33
+IjnajE[Reg9PZ15]C_eZ2K3
+R1
+w1754181792
+8F:/digital_design/PROJECTS/PROJECT_1/DSP48A1.v
+FF:/digital_design/PROJECTS/PROJECT_1/DSP48A1.v
+!i122 31
+L0 1 264
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 OL;L;2021.1;73
+r1
+!s85 0
+31
+!s108 1754191422.000000
+!s107 F:/digital_design/PROJECTS/PROJECT_1/DSP48A1.v|
+!s90 F:/digital_design/PROJECTS/PROJECT_1/DSP48A1.v|-work|work|
+!i113 0
+Z5 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+n@d@s@p48@a1
+vDSP48A1_TB
+!s110 1754183797
+!i10b 1
+!s100 =EfAhShhHF3eCYL=;K<O?1
+I0XBKkP:]NF<[l>@<h1QU=2
+R1
+w1754182645
+8F:/digital_design/PROJECTS/PROJECT_1/DSP48A1_TB.V
+FF:/digital_design/PROJECTS/PROJECT_1/DSP48A1_TB.V
+!i122 30
+L0 1 156
+R3
+R4
+r1
+!s85 0
+31
+!s108 1754183797.000000
+!s107 F:/digital_design/PROJECTS/PROJECT_1/DSP48A1_TB.V|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/digital_design/PROJECTS/PROJECT_1/DSP48A1_TB.V|
+!i113 0
+R5
+R2
+n@d@s@p48@a1_@t@b
+vREG_MUX_BLOCK
+!s110 1754182319
+!i10b 1
+!s100 1TiYfm_>MCPMbcGW<8C_]1
+I?Mf>LnJlzV1EN?9jB[bc=1
+R1
+w1753705967
+8F:/digital_design/PROJECTS/PROJECT_1/REG_MUX_BLOCK.V
+FF:/digital_design/PROJECTS/PROJECT_1/REG_MUX_BLOCK.V
+!i122 29
+L0 1 46
+R3
+R4
+r1
+!s85 0
+31
+!s108 1754182319.000000
+!s107 F:/digital_design/PROJECTS/PROJECT_1/REG_MUX_BLOCK.V|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/digital_design/PROJECTS/PROJECT_1/REG_MUX_BLOCK.V|
+!i113 0
+R5
+R2
+n@r@e@g_@m@u@x_@b@l@o@c@k

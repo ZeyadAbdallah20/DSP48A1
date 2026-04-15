@@ -1,0 +1,10 @@
+Index@CheckId@Status@Category@DesignCategory@Severity@FileId@Module@ArgList@ClusterInfo@OldRtlId
+a755c076@0@uninspected@Rtl Design Style@Rtl Design Style@Info@0@"DSP48A1"@"0:DSP48A1#1:DSP48A1.v#rtl_id:9ecde9dd_00200"@"0"@""
+ff6e3de1@1@uninspected@Rtl Design Style@Rtl Design Style@Info@0@"DSP48A1"@"0:8#1:5#2:DSP48A1#3:DSP48A1.v#"@"0"@""
+4bdd442d@2@uninspected@Clock@Implementation@Info@1@"REG_MUX_BLOCK"@"0:rst#1:REG_MUX_BLOCK#2:REG_MUX_BLOCK.V#"@"0"@""
+b1134a88@3@uninspected@Rtl Design Style@Rtl Design Style@Info@0@"DSP48A1"@"0:DSP48A1#1:DSP48A1.v#"@"1"@""
+b1134a88_1@3@uninspected@Rtl Design Style@Rtl Design Style@Info@0@"DSP48A1"@"0:DSP48A1#1:DSP48A1.v#"@"-1"@""
+d18c1e67@3@uninspected@Rtl Design Style@Rtl Design Style@Info@1@"REG_MUX_BLOCK"@"0:REG_MUX_BLOCK#1:REG_MUX_BLOCK.V#"@"0"@""
+193c9cac@4@uninspected@Reset@Implementation@Info@1@"REG_MUX_BLOCK"@"0:CYO_MUX.out#1:REG_MUX_BLOCK#2:REG_MUX_BLOCK.V#"@""@""
+674a2089@5@uninspected@Reset@Implementation@Info@0@"DSP48A1"@"0:CYO_MUX#1:rst#2:DSP48A1#3:DSP48A1.v#"@"0"@""
+

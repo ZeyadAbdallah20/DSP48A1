@@ -1,0 +1,50 @@
+>8
+v366
+t44
+c45
+#8 p4989 @zi_dff_o1_10*i1
+#0 p0 @zi_dff_o8_i8_5*i1_i8_3*i1
+#1 p273 @REG_MUX_BLOCK_1446329061
+#2 p1238 @zi_dff_o18_i18_5*i1_i18_3*i1
+#3 p1517 @REG_MUX_BLOCK_1177329629
+#4 p2489 @zi_dff_o36_i36_5*i1_i36_3*i1
+#5 p2768 @REG_MUX_BLOCK_46084315
+#6 p3738 @zi_dff_o48_i48_5*i1_i48_3*i1
+#7 p4017 @REG_MUX_BLOCK_1188851851
+#9 p5244 @REG_MUX_BLOCK_1722059586
+#10 p6188 @zi_const_1'b1_o1
+#11 p6310 @zi_const_1'b0_o1
+#12 p6432 @zi_assign_o18_i18
+#13 p6566 @zi_mux_o18_i1_2*i18
+#14 p6732 @zi_oper_1_o18_2*i18
+#15 p6882 @zi_oper_0_o18_2*i18
+#16 p7032 @zi_mux_o48_i1_2*i48
+#17 p7198 @zi_const_30'b0_o30
+#18 p7327 @zi_oper_32_o32_i30_i2
+#19 p7502 @zi_const_0_o32
+#20 p7623 @zi_oper_14_o1_2*i32
+#21 p7782 @zi_const_0_o48
+#22 p7903 @zi_const_1_o32
+#23 p8024 @zi_const_12'b0_o12
+#24 p8153 @zi_oper_32_o48_i12_i36
+#25 p8330 @zi_const_2_o32
+#26 p8451 @zi_oper_32_o48_i12_2*i18
+#27 p8643 @zi_assign_o48_i48
+#28 p8777 @zi_const_18'b0_o18
+#29 p8906 @zi_oper_32_o36_2*i18
+#30 p9070 @zi_oper_3_o36_2*i36
+#31 p9220 @zi_assign_o36_i36
+#32 p9354 @zi_assign_o1_i1
+#33 p9482 @zi_oper_32_o49_i1_i48
+#34 p9654 @zi_oper_1_o49_2*i49
+#35 p9804 @zi_const_48'b0_o48
+#36 p9933 @zi_oper_32_o49_i48_i1
+#37 p10105 @zi_oper_0_o49_2*i49
+#38 p10255 @zi_mux_o1_3*i1
+#39 p10405 @zi_oper_38_o1_i8
+#40 p10546 @zi_oper_38_o12_i18
+#41 p10694 @zi_oper_38_o2_i8
+#42 p10838 @zi_oper_38_o48_i49
+#43 p10986 @zi_oper_38_o1_i49
+#44 p11129 @DSP48A1
+<8

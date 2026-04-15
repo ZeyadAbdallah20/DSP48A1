@@ -1,0 +1,120 @@
+====================================================================================================
+Lint Check Report
+Questa Lint  Version 2021.1 4558100 win64 28-Jan-2021
+
+Timestamp            : Sun Aug  3 06:24:27 2025
+Description          : Report for referring checks count, check violations details, and  design information
+Design               : DSP48A1
+Database             : F:/digital_design/PROJECTS/PROJECT_1/lint.db
+Design Quality Score : 100%
+
+Sections:
+   Section 1 : Check Summary
+   Section 2 : Check Details
+   Section 3 : Design Information
+====================================================================================================
+
+
+====================================================================================================
+Section 1 : Check Summary
+====================================================================================================
+-------------
+| Error (0) |
+-------------
+
+---------------
+| Warning (0) |
+---------------
+
+------------
+| Info (7) |
+------------
+  async_reset_active_high                 : 1
+  condition_const                         : 1
+  flop_async_reset_const                  : 1
+  reset_port_connection_static            : 1
+  always_signal_assign_large              : 1
+  multi_ports_in_single_line              : 2
+
+----------------
+| Resolved (0) |
+----------------
+
+
+====================================================================================================
+Section 2 : Check Details
+====================================================================================================
+-------------
+| Error (0) |
+-------------
+
+
+---------------
+| Warning (0) |
+---------------
+
+
+------------
+| Info (7) |
+------------
+
+Check: async_reset_active_high [Category: Clock] (1)
+       [Message: Asynchronous reset is active high. Reset '<reset>', Module '<module>', File '<file>', Line '<line>'.]
+-----------------------------------------------------------------------------------------------------------------------
+async_reset_active_high: [uninspected] Asynchronous reset is active high. Reset 'rst', Module 'REG_MUX_BLOCK', File 'F:/digital_design/PROJECTS/PROJECT_1/REG_MUX_BLOCK.V', Line '25'.
+
+
+Check: condition_const [Category: Rtl Design Style] (1)
+       [Message: Condition expression is a constant. Module '<module>', File '<file>', Line '<line>'.]
+-------------------------------------------------------------------------------------------------------
+condition_const: [uninspected] Condition expression is a constant. Module 'DSP48A1', File 'F:/digital_design/PROJECTS/PROJECT_1/DSP48A1.v', Line '175'. [RTL ID:9ecde9dd_00200]
+
+
+Check: flop_async_reset_const [Category: Reset] (1)
+       [Message: Constant value drives reset pin of asynchronous flop. Flop '<flop>', Module '<module>', File '<file>', Line '<line>'.]
+----------------------------------------------------------------------------------------------------------------------------------------
+flop_async_reset_const: [uninspected] Constant value drives reset pin of asynchronous flop. Flop 'CYO_MUX.out', Module 'REG_MUX_BLOCK', File 'F:/digital_design/PROJECTS/PROJECT_1/REG_MUX_BLOCK.V', Line '9'.
+
+
+Check: reset_port_connection_static [Category: Reset] (1)
+       [Message: Reset port is connected to a static value. Instance '<instance>', Formal reset port '<port>', Module '<module>', File '<file>', Line '<line>'.]
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+reset_port_connection_static: [uninspected] Reset port is connected to a static value. Instance 'CYO_MUX', Formal reset port 'rst', Module 'DSP48A1', File 'F:/digital_design/PROJECTS/PROJECT_1/DSP48A1.v', Line '162'.
+
+
+Check: always_signal_assign_large [Category: Rtl Design Style] (1)
+       [Message: Always block has more signal assignments than the specified limit. Total count '<count>', Specified limit '<limit>', Module '<module>', File '<file>', Line '<line>'.]
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+always_signal_assign_large: [uninspected] Always block has more signal assignments than the specified limit. Total count '8', Specified limit '5', Module 'DSP48A1', File 'F:/digital_design/PROJECTS/PROJECT_1/DSP48A1.v', Line '173'.
+
+
+Check: multi_ports_in_single_line [Category: Rtl Design Style] (2)
+       [Message: Multiple ports are declared in one line. Module '<module>', File '<file>', Line '<line>'.]
+------------------------------------------------------------------------------------------------------------
+multi_ports_in_single_line: [uninspected] Multiple ports are declared in one line. Module 'DSP48A1', File 'F:/digital_design/PROJECTS/PROJECT_1/DSP48A1.v', Line '32'.
+    1 more occurrence at: line 34.
+
+multi_ports_in_single_line: [uninspected] Multiple ports are declared in one line. Module 'REG_MUX_BLOCK', File 'F:/digital_design/PROJECTS/PROJECT_1/REG_MUX_BLOCK.V', Line '8'.
+
+
+
+----------------
+| Resolved (0) |
+----------------
+
+
+
+====================================================================================================
+Section 3 : Design Information
+====================================================================================================
+-----------
+| Summary |
+-----------
+  Register Bits                           : 232
+  Latch Bits                              : 0
+  User-specified Blackboxes               : 0
+  Inferred Blackboxes                     : 0
+  Empty Modules                           : 0
+  Unresolved Modules                      : 0
+  Hierarchical IPs                        : 0
+

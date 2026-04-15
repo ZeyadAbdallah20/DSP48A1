@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<autopilotfilemapping:AutoPilotFileMapping xmlns:autopilotfilemapping="www.autoesl.com/autopilotfilemapping">
+  <source>
+    <originFiles name="REG_MUX_BLOCK.V" path="F:\digital_design\PROJECTS\PROJECT_1\REG_MUX_BLOCK.V"/>
+    <originFiles name="REG_MUX_BLOCK.V" path="F:\digital_design\PROJECTS\PROJECT_1\REG_MUX_BLOCK.V"/>
+  </source>
+  <testbench/>
+</autopilotfilemapping:AutoPilotFileMapping>

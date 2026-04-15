@@ -1,0 +1,7 @@
+condition_const:off
+always_signal_assign_large:off
+async_reset_active_high:off
+multi_ports_in_single_line:off
+flop_async_reset_const:on
+reset_port_connection_static:off
+
